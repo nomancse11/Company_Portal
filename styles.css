@@ -1,0 +1,212 @@
+/* --- Global & Body Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center items vertically */
+    min-height: 100vh;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+/* Base Container for Forms and Profile */
+.container {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px; /* Auth forms are narrower */
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* --- App Container for Profile (Wider) --- */
+#app-container {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px; /* Profile view is wider */
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.hidden {
+    display: none !important; 
+}
+
+/* --- Input Groups & Forms --- */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 500;
+}
+
+.input-group input, .input-group select, .input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.switch-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.switch-link a {
+    color: #2ECC71;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.btn.primary {
+    background-color: #2ECC71;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #27AE60;
+}
+
+.btn.secondary {
+    background-color: #6c757d;
+    color: white;
+    width: auto;
+    display: inline-block;
+    padding: 10px 20px;
+}
+
+.btn.logout {
+    background-color: #E74C3C;
+    color: white;
+    width: auto;
+    padding: 10px 20px;
+}
+
+.btn.logout:hover {
+    background-color: #C0392B;
+}
+
+/* Profile Specific Layout */
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    margin-bottom: 20px;
+}
+
+.current-user-info {
+    font-size: 0.9em;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: white;
+}
+.tag.manager { background-color: #2ECC71; }
+.tag.hr { background-color: #27AE60; }
+.tag.employee { background-color: #A3E4D7; color: #333; }
+.tag.admin { background-color: #E74C3C; }
+
+.profile-section {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.profile-section h3 {
+    color: #2ECC71;
+    border-bottom: 1px solid #2ECC71;
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.info-grid, .input-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px 20px;
+}
+
+.info-item strong {
+    color: #333;
+    display: block;
+    margin-bottom: 3px;
+    font-weight: 600;
+}
+
+.info-item.full-row, .input-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.action-buttons, .form-actions {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+}
+
+.form-actions button {
+    width: auto;
+    display: inline-block;
+    margin: 0 10px;
+    padding: 10px 20px;
+}
+
+.portal-footer {
+    text-align: right;
+    padding-top: 10px;
+}
+
+/* User Role Restrictions */
+.restricted {
+    opacity: 0.5;
+    pointer-events: none;
+    background-color: #fef4f4;
+}
+
+.restricted-edit {
+    background-color: #fffaf4;
+    border-color: #A3E4D7;
+}
